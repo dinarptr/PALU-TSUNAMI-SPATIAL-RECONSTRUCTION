@@ -1,0 +1,21 @@
+# Versions printed by the notebook
+torch==2.14.1
+scikit-learn==1.6.1
+xgboost==3.4.1
+optuna==5.1.0
+shap==0.54.1
+numpy==2.4.6
+pandas==2.2.3
+scipy==1.16.3
+
+# Version not recorded in the notebook
+netCDF4
+xarray
+rasterio
+geopandas
+pyproj
+shapely
+requests
+matplotlib
+joblib
+statsmodels
